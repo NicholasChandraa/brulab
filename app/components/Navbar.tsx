@@ -121,17 +121,17 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -12, scale: 0.97 }}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            className="fixed top-[95px] left-4 right-4 z-40 glass-warm shadow-neumorphic rounded-3xl p-6 lg:hidden max-h-[calc(100vh-100px)] overflow-y-auto"
+            className="fixed top-[80px] left-0 right-0 mx-auto max-w-4xl px-4 z-40 mt-2 lg:hidden"
           >
-            <div className="flex flex-col gap-6">
+            <div className="flex flex-col rounded-2xl shadow-neumorphic border border-[#4A3728]/10 overflow-hidden" style={{ background: "#FAF5EE" }}>
               {/* Links */}
-              <ul className="flex flex-col gap-2 border-b border-[#4A3728]/10 pb-6">
+              <ul className="flex flex-col px-2 pt-2 pb-2">
                 {navLinks.map((link) => (
                   <li key={link.href}>
                     <a
                       href={link.href}
                       onClick={() => setMenuOpen(false)}
-                      className="block py-3 px-4 rounded-2xl text-[#1A110D] font-bold text-lg hover:bg-[#D97706]/10 hover:text-[#D97706] transition-colors cursor-pointer"
+                      className="flex items-center py-2.5 px-3 rounded-xl text-[#1A110D] font-medium text-sm hover:bg-[#D97706]/10 hover:text-[#D97706] transition-colors cursor-pointer"
                     >
                       {link.label}
                     </a>
@@ -139,18 +139,20 @@ export default function Navbar() {
                 ))}
               </ul>
 
-              {/* Order Links & Location */}
-              <div className="flex flex-col gap-3">
-                <p className="text-xs font-bold uppercase tracking-widest text-[#D97706] px-4">Pesan Delivery</p>
-                <div className="grid grid-cols-2 gap-3 px-4">
+              {/* Divider */}
+              <div className="mx-4 border-t border-[#4A3728]/10" />
+
+              {/* Order + Location */}
+              <div className="px-4 py-3 flex flex-col gap-2">
+                <div className="grid grid-cols-2 gap-2">
                   <a
                     href="https://r.grab.com/g/6-20250223_183215_6AC4B52D188A43EE8D9283EA5417E5EC_MEXMPS-6-C64YHE4FCX2DTA"
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => setMenuOpen(false)}
-                    className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-white/50 border border-white/40 shadow-sm text-sm font-semibold hover:bg-white transition-colors"
+                    className="flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-white border border-[#4A3728]/10 text-xs font-semibold text-[#1A110D] hover:border-[#D97706]/30 transition-colors"
                   >
-                    <GrabIcon className="w-5 h-5" />
+                    <GrabIcon className="w-4 h-4" />
                     Grab
                   </a>
                   <a
@@ -158,23 +160,20 @@ export default function Navbar() {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => setMenuOpen(false)}
-                    className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-white/50 border border-white/40 shadow-sm text-sm font-semibold hover:bg-white transition-colors"
+                    className="flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-white border border-[#4A3728]/10 text-xs font-semibold text-[#1A110D] hover:border-[#D97706]/30 transition-colors"
                   >
-                    <GoFoodIcon className="w-5 h-5" />
+                    <GoFoodIcon className="w-4 h-4" />
                     GoFood
                   </a>
                 </div>
-              </div>
-
-              <div className="px-4 mt-2">
                 <a
                   href="https://maps.app.goo.gl/X9iFm1p1tFv2V3a88"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setMenuOpen(false)}
-                  className="flex items-center gap-3 py-3.5 px-5 rounded-2xl bg-[#1A110D] text-white font-semibold hover:bg-[#4A3728] transition-colors"
+                  className="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-[#1A110D] text-white text-xs font-semibold hover:bg-[#4A3728] transition-colors"
                 >
-                  <MapPin size={18} className="text-[#D97706]" />
+                  <MapPin size={13} className="text-[#D97706]" />
                   Temukan Lokasi BruLab BSD
                 </a>
               </div>
