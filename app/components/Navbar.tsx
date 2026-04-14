@@ -7,9 +7,10 @@ import { GrabIcon, GoFoodIcon } from "./BrandIcons";
 
 const navLinks = [
   { label: "Beranda", href: "#hero" },
-  { label: "Menu Favorit", href: "#menu" },
-  { label: "Menu Lengkap", href: "#full-menu" },
+  { label: "Menu", href: "#full-menu" },
   { label: "Tentang", href: "#about" },
+  { label: "Fasilitas", href: "#info" },
+  { label: "FAQ", href: "#faq" },
   { label: "Ulasan", href: "#reviews" },
 ];
 

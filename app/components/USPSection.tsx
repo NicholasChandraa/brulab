@@ -58,7 +58,7 @@ export default function USPSection() {
           initial={{ opacity: 0, scale: 0.95 }}
           animate={inView ? { opacity: 1, scale: 1 } : {}}
           transition={{ duration: 0.8, ease: [0.23, 1, 0.32, 1], delay: 0.2 }}
-          className="flex-1 w-full relative max-w-md md:max-w-none mx-auto"
+          className="flex-1 w-full relative max-w-[260px] sm:max-w-sm md:max-w-none mx-auto"
         >
           {/* Main decorative glass container */}
           <div className="relative rounded-[2.5rem] aspect-square md:aspect-[4/5] shadow-neumorphic p-3 glass-warm group">
@@ -76,13 +76,13 @@ export default function USPSection() {
             </div>
 
             {/* Floating glass badge */}
-            <div className="absolute bottom-8 -left-6 md:-left-12 glass-warm shadow-[8px_8px_20px_rgba(74,55,40,0.15),-5px_-5px_14px_rgba(255,248,240,0.8)] rounded-2xl p-5 flex items-center gap-4 max-w-xs animate-[float_6s_ease-in-out_infinite]">
-              <div className="w-12 h-12 rounded-full bg-[#D97706]/20 flex items-center justify-center flex-shrink-0">
-                <span className="text-[#D97706] font-bold text-xl">BSD</span>
+            <div className="absolute bottom-5 -left-3 md:-left-12 glass-warm shadow-[8px_8px_20px_rgba(74,55,40,0.15),-5px_-5px_14px_rgba(255,248,240,0.8)] rounded-xl md:rounded-2xl p-3 md:p-5 flex items-center gap-2.5 md:gap-4 animate-[float_6s_ease-in-out_infinite]">
+              <div className="w-8 h-8 md:w-12 md:h-12 rounded-full bg-[#D97706]/20 flex items-center justify-center flex-shrink-0">
+                <span className="text-[#D97706] font-bold text-sm md:text-xl">BSD</span>
               </div>
               <div>
-                <p className="text-sm font-bold text-[#1A110D] mb-0.5">BruLab Space</p>
-                <p className="text-xs text-[#4A3728]/70">Tempat meracik ide.</p>
+                <p className="text-xs md:text-sm font-bold text-[#1A110D] mb-0.5">BruLab Space</p>
+                <p className="text-[10px] md:text-xs text-[#4A3728]/70">Tempat meracik ide.</p>
               </div>
             </div>
             

@@ -69,7 +69,7 @@ function FAQItem({ faq, index, inView }: { faq: typeof faqs[0]; index: number; i
             transition={{ duration: 0.35, ease: EASE_OUT }}
             className="overflow-hidden"
           >
-            <p className="text-sm text-[#4A3728]/70 leading-relaxed pb-5 pr-10">
+            <p className="text-sm text-[#4A3728]/70 leading-relaxed pb-5 pr-4 sm:pr-10">
               {faq.a}
             </p>
           </motion.div>

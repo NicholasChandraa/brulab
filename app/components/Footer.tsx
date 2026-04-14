@@ -91,7 +91,9 @@ export default function Footer() {
               {[
                 { label: "Menu Kami", href: "#full-menu" },
                 { label: "Tentang Kami", href: "#about" },
-                { label: "Review", href: "#reviews" },
+                { label: "Fasilitas", href: "#info" },
+                { label: "FAQ", href: "#faq" },
+                { label: "Ulasan", href: "#reviews" },
               ].map((l) => (
                 <li key={l.label}>
                   <a
