@@ -1,0 +1,94 @@
+- generic:
+  - generic [active]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - navigation [ref=e6]:
+            - button "previous" [disabled] [ref=e7]:
+              - img "previous" [ref=e8]
+            - generic [ref=e10]:
+              - generic [ref=e11]: 1/
+              - text: "1"
+            - button "next" [disabled] [ref=e12]:
+              - img "next" [ref=e13]
+          - img
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - img [ref=e17]
+            - generic "Latest available version is detected (16.2.3)." [ref=e19]: Next.js 16.2.3
+            - generic [ref=e20]: Turbopack
+          - img
+      - dialog "Build Error" [ref=e22]:
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - generic [ref=e29]: Build Error
+              - generic [ref=e30]:
+                - button "Copy Error Info" [ref=e31] [cursor=pointer]:
+                  - img [ref=e32]
+                - button "No related documentation found" [disabled] [ref=e34]:
+                  - img [ref=e35]
+                - button "Attach Node.js inspector" [ref=e37] [cursor=pointer]:
+                  - img [ref=e38]
+            - generic [ref=e47]: Parsing CSS source code failed
+          - generic [ref=e49]:
+            - generic [ref=e51]:
+              - img [ref=e53]
+              - generic [ref=e55]: ./app/globals.css (1381:8)
+              - button "Open in editor" [ref=e56] [cursor=pointer]:
+                - img [ref=e58]
+            - generic [ref=e61]:
+              - generic [ref=e62]: Parsing CSS source code failed
+              - generic [ref=e63]: 1379 |
+              - generic [ref=e64]: "}"
+              - generic [ref=e65]: 1380 |
+              - generic [ref=e66]: "}"
+              - text: ">"
+              - generic [ref=e67]: 1381 |
+              - generic [ref=e68]: "@"
+              - text: import
+              - generic [ref=e69]: url(
+              - generic [ref=e70]:
+                - text: "'"
+                - link "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,300;14..32,400;14...." [ref=e71] [cursor=pointer]:
+                  - /url: https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,300;14..32,400;14....
+              - generic [ref=e72]: "|"
+              - text: ^
+              - generic [ref=e73]: 1382 |
+              - generic [ref=e74]: "*, *::before, *::after {"
+              - generic [ref=e75]: 1383 |
+              - generic [ref=e76]: "box-sizing: border-box;"
+              - generic [ref=e77]: 1384 |
+              - generic [ref=e78]: "} @import rules must precede all rules aside from @charset and @layer statements Generated code of PostCSS transform of file content of app/globals.css: ./app/globals.css:1381:8"
+              - generic [ref=e79]: 1379 |
+              - generic [ref=e80]: "}"
+              - generic [ref=e81]: 1380 |
+              - generic [ref=e82]: "}"
+              - text: ">"
+              - generic [ref=e83]: 1381 |
+              - generic [ref=e84]: "@"
+              - text: import
+              - generic [ref=e85]: url(
+              - generic [ref=e86]:
+                - text: "'"
+                - link "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,300;14..32,400;14...." [ref=e87] [cursor=pointer]:
+                  - /url: https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,300;14..32,400;14....
+              - generic [ref=e88]: "|"
+              - text: ^
+              - generic [ref=e89]: 1382 |
+              - generic [ref=e90]: "*, *::before, *::after {"
+              - generic [ref=e91]: 1383 |
+              - generic [ref=e92]: "box-sizing: border-box;"
+              - generic [ref=e93]: 1384 |
+              - generic [ref=e94]: "} Import trace: Client Component Browser: ./app/globals.css [Client Component Browser] ./app/layout.tsx [Server Component]"
+        - generic [ref=e95]: "1"
+        - generic [ref=e96]: "2"
+    - generic [ref=e101] [cursor=pointer]:
+      - button "Open Next.js Dev Tools" [ref=e102]:
+        - img [ref=e103]
+      - button "Open issues overlay" [ref=e107]:
+        - generic [ref=e108]:
+          - generic [ref=e109]: "0"
+          - generic [ref=e110]: "1"
+        - generic [ref=e111]: Issue
+  - alert [ref=e112]

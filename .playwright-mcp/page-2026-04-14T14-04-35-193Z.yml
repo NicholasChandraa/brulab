@@ -1,0 +1,620 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Bru Lab home" [ref=e4] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=e6]
+        - generic [ref=e8]: Bru Lab
+      - list [ref=e9]:
+        - listitem [ref=e10]:
+          - link "Menu" [ref=e11] [cursor=pointer]:
+            - /url: "#full-menu"
+        - listitem [ref=e12]:
+          - link "Tentang" [ref=e13] [cursor=pointer]:
+            - /url: "#about"
+        - listitem [ref=e14]:
+          - link "Review" [ref=e15] [cursor=pointer]:
+            - /url: "#reviews"
+      - link "Lihat Menu" [ref=e16] [cursor=pointer]:
+        - /url: "#menu"
+  - main [ref=e17]:
+    - generic [ref=e18]:
+      - img
+      - generic [ref=e19]:
+        - generic [ref=e21]:
+          - img [ref=e22]
+          - text: Specialty Coffee Artisan
+        - heading "Sentuhan Presisi," [level=1] [ref=e26]
+        - heading "Sensasi Kopi Sejati." [level=1] [ref=e28]
+        - paragraph [ref=e29]: Nikmati mahakarya specialty coffee dengan kehangatan artisanal khas Bru Lab.
+        - generic [ref=e30]:
+          - link "Lihat Menu Kami" [ref=e31] [cursor=pointer]:
+            - /url: "#menu"
+            - text: Lihat Menu Kami
+            - img [ref=e32]
+          - link "Tentang Kami" [ref=e34] [cursor=pointer]:
+            - /url: "#about"
+        - generic [ref=e35]:
+          - generic [ref=e36]: Pesan via
+          - link "Pesan di Grab" [ref=e37] [cursor=pointer]:
+            - /url: https://r.grab.com/g/6-20250223_183215_6AC4B52D188A43EE8D9283EA5417E5EC_MEXMPS-6-C64YHE4FCX2DTA
+            - img [ref=e38]
+            - text: Grab
+          - link "Pesan di GoFood" [ref=e41] [cursor=pointer]:
+            - /url: https://gofood.link/a/NNXGtg7
+            - img [ref=e42]
+            - text: GoFood
+        - generic [ref=e47]:
+          - img "Specialty coffee being carefully prepared at Bru Lab" [ref=e48]
+          - generic [ref=e51]:
+            - paragraph [ref=e52]: Today's Highlight
+            - paragraph [ref=e53]: Magic Coffee — Double Ristretto, notes of Fruity & Choco
+      - generic [ref=e55]: Scroll
+    - generic [ref=e57]:
+      - generic [ref=e58]:
+        - generic [ref=e59]: Mengapa Bru Lab
+        - heading "Lebih dari Sekadar Kopi" [level=2] [ref=e60]
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - img [ref=e64]
+          - generic [ref=e66]:
+            - heading "Eksplorasi Rasa Tanpa Batas" [level=3] [ref=e67]
+            - paragraph [ref=e68]: Menu House Specialty unik seperti Jeju Dream — setiap tegukan adalah petualangan rasa yang tak terduga.
+        - generic [ref=e70]:
+          - img [ref=e72]
+          - generic [ref=e75]:
+            - heading "Kurasi Biji Kopi Premium" [level=3] [ref=e76]
+            - paragraph [ref=e77]: Manual Brew dengan biji ber-notes kompleks, dipilih secara ketat dari perkebunan terbaik Nusantara.
+        - generic [ref=e79]:
+          - img [ref=e81]
+          - generic [ref=e83]:
+            - heading "Artisanal Bru Bites" [level=3] [ref=e84]
+            - paragraph [ref=e85]: Pendamping kopi sempurna seperti Madeleine — dibuat fresh setiap hari, layaknya café di Paris.
+    - generic [ref=e87]:
+      - generic [ref=e88]:
+        - generic [ref=e89]:
+          - generic [ref=e90]: Pilihan Kami
+          - heading "Menu Favorit" [level=2] [ref=e91]
+        - paragraph [ref=e92]: Setiap menu dirancang untuk memberikan pengalaman rasa yang presisi dan tak terlupakan.
+      - generic [ref=e93]:
+        - generic [ref=e94] [cursor=pointer]:
+          - img "Magic Coffee with latte art" [ref=e95]
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - generic [ref=e99]: Signature
+              - generic [ref=e100]: 45k
+            - generic [ref=e101]:
+              - paragraph [ref=e102]: Fruity · Choco
+              - heading "Magic Coffee" [level=3] [ref=e103]
+              - paragraph [ref=e104]: Double Ristretto + Creamy Milk
+        - generic [ref=e105] [cursor=pointer]:
+          - img "Amber Bloom tea-coffee fusion" [ref=e106]
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - generic [ref=e110]: New
+              - generic [ref=e111]: 38k
+            - generic [ref=e112]:
+              - paragraph [ref=e113]: Floral · Citrus
+              - heading "Amber Bloom" [level=3] [ref=e114]
+              - paragraph [ref=e115]: Warm Tea & Fresh Sensation
+        - generic [ref=e116] [cursor=pointer]:
+          - img "Fresh Rancabali filter coffee" [ref=e117]
+          - generic [ref=e119]:
+            - generic [ref=e120]:
+              - generic [ref=e121]: Single Origin
+              - generic [ref=e122]: 42k
+            - generic [ref=e123]:
+              - paragraph [ref=e124]: Pineapple · Blood Orange
+              - heading "Fresh Rancabali" [level=3] [ref=e125]
+              - paragraph [ref=e126]: Filter Coffee
+        - generic [ref=e127] [cursor=pointer]:
+          - img "Artisanal Strawberry Cheese Cream Madeleine" [ref=e128]
+          - generic [ref=e130]:
+            - generic [ref=e131]:
+              - generic [ref=e132]: Bru Bites
+              - generic [ref=e133]: 25k
+            - generic [ref=e134]:
+              - paragraph [ref=e135]: Sweet · Creamy · Tangy
+              - heading "Strawberry Cheese Cream Madeleine" [level=3] [ref=e136]
+              - paragraph [ref=e137]: Artisanal Bites
+      - link "Lihat Menu Lengkap" [ref=e139] [cursor=pointer]:
+        - /url: "#"
+    - generic [ref=e141]:
+      - generic [ref=e142]:
+        - generic [ref=e143]: Semua Menu
+        - heading "Daftar Menu Lengkap" [level=2] [ref=e144]
+        - paragraph [ref=e145]: Setiap minuman dikalibrasi dengan teliti — dari espresso klasik hingga filter coffee eksperimental.
+        - generic [ref=e146]:
+          - link "The Classics" [ref=e147] [cursor=pointer]:
+            - /url: "#menu-classics"
+            - img [ref=e148]
+            - text: The Classics
+          - link "Manual Brew / Filter Coffee" [ref=e150] [cursor=pointer]:
+            - /url: "#menu-filter"
+            - img [ref=e151]
+            - text: Manual Brew / Filter Coffee
+          - link "Modern Take" [ref=e153] [cursor=pointer]:
+            - /url: "#menu-modern"
+            - img [ref=e154]
+            - text: Modern Take
+          - link "Bru Bites" [ref=e157] [cursor=pointer]:
+            - /url: "#menu-bites"
+            - img [ref=e158]
+            - text: Bru Bites
+      - generic [ref=e160]:
+        - generic [ref=e161]:
+          - generic [ref=e162]:
+            - img [ref=e164]
+            - generic [ref=e166]:
+              - heading "The Classics" [level=3] [ref=e167]
+              - paragraph [ref=e168]: Menu kopi basic dengan presisi kalibrasi yang tinggi.
+          - generic [ref=e169]:
+            - generic [ref=e170]:
+              - generic [ref=e171]:
+                - heading "Magic Coffee" [level=4] [ref=e173]
+                - paragraph [ref=e174]: Perpaduan double ristretto yang strong dengan susu yang creamy. Pembeli bisa memilih biji kopi fruity atau chocolate.
+              - generic [ref=e175]: Rp 35.000
+            - generic [ref=e176]:
+              - generic [ref=e177]:
+                - heading "Classic Cappuccino" [level=4] [ref=e179]
+                - paragraph [ref=e180]: Espresso beraroma dengan tekstur creamy, juga dengan pilihan beans fruity yang segar atau chocolate yang bold.
+              - generic [ref=e181]: Rp 30.000
+        - generic [ref=e182]:
+          - generic [ref=e183]:
+            - img [ref=e185]
+            - generic [ref=e187]:
+              - heading "Manual Brew / Filter Coffee" [level=3] [ref=e188]
+              - paragraph [ref=e189]: Daya tarik utama bagi para coffee snobs — tasting notes dan proses fermentasi yang sangat eksperimental, layaknya sebuah lab.
+          - generic [ref=e190]:
+            - generic [ref=e191]:
+              - generic [ref=e192]:
+                - heading "Fresh Rancabali" [level=4] [ref=e194]
+                - generic [ref=e195]:
+                  - generic [ref=e196]: "Notes:"
+                  - generic [ref=e197]: Pineapple
+                  - generic [ref=e198]: Margarita
+                  - generic [ref=e199]: Blood Orange
+                - generic [ref=e201]:
+                  - img [ref=e202]
+                  - text: Lactic Fermentation
+              - generic [ref=e205]: Rp 45.000
+            - generic [ref=e206]:
+              - generic [ref=e207]:
+                - heading "Blueberry Juice" [level=4] [ref=e209]
+                - generic [ref=e210]:
+                  - generic [ref=e211]: "Notes:"
+                  - generic [ref=e212]: Blackcurrant
+                  - generic [ref=e213]: Blueberry
+                  - generic [ref=e214]: Grape Milk Chocolate
+                - generic [ref=e215]:
+                  - generic [ref=e216]:
+                    - img [ref=e217]
+                    - text: Wethull Blueberry
+                  - generic [ref=e220]:
+                    - img [ref=e221]
+                    - text: Roasted by
+                    - generic [ref=e223]: Rona Roastery
+              - generic [ref=e224]: Rp 45.000
+            - generic [ref=e225]:
+              - generic [ref=e226]:
+                - heading "Liberica Prau Temanggung" [level=4] [ref=e228]
+                - generic [ref=e229]:
+                  - generic [ref=e230]: "Notes:"
+                  - generic [ref=e231]: Floral
+                  - generic [ref=e232]: Monk Fruit
+                  - generic [ref=e233]: Sugarcane Finish
+                - generic [ref=e234]:
+                  - generic [ref=e235]:
+                    - img [ref=e236]
+                    - text: Natural with Yeast Fermentation
+                  - generic [ref=e239]:
+                    - img [ref=e240]
+                    - text: Roasted by
+                    - generic [ref=e242]: Rumah Sangrai Bloom
+              - generic [ref=e243]: Rp 45.000
+            - generic [ref=e244]:
+              - generic [ref=e245]:
+                - heading "B.O.P Best Of Prau" [level=4] [ref=e247]
+                - generic [ref=e248]:
+                  - generic [ref=e249]: "Notes:"
+                  - generic [ref=e250]: Guava
+                  - generic [ref=e251]: Lavender
+                  - generic [ref=e252]: Lemongrass
+                  - generic [ref=e253]: Orange
+                - generic [ref=e254]:
+                  - generic [ref=e255]:
+                    - img [ref=e256]
+                    - text: Hybrid Mosto Brew Yeast Double Ferment
+                  - generic [ref=e259]:
+                    - img [ref=e260]
+                    - text: Roasted by
+                    - generic [ref=e262]: JB Coffee
+              - generic [ref=e263]: Rp 45.000
+        - generic [ref=e264]:
+          - generic [ref=e265]:
+            - img [ref=e267]
+            - generic [ref=e270]:
+              - heading "Modern Take" [level=3] [ref=e271]
+              - paragraph [ref=e272]: Kreasi minuman kekinian dengan sentuhan bahan premium.
+          - generic [ref=e273]:
+            - generic [ref=e274]:
+              - generic [ref=e275]:
+                - heading "Spanish Latte" [level=4] [ref=e277]
+                - paragraph [ref=e278]: Perpaduan espresso dan susu dengan sentuhan manis dari susu kental yang lembut.
+              - generic [ref=e279]: Rp 35.000
+            - generic [ref=e280]:
+              - generic [ref=e281]:
+                - heading "Aren Latte" [level=4] [ref=e283]
+                - paragraph [ref=e284]: Manis alami dari gula aren dengan profil rasa karamel.
+              - generic [ref=e285]: Rp 35.000
+            - generic [ref=e286]:
+              - generic [ref=e287]:
+                - heading "Black Sesame Latte" [level=4] [ref=e289]
+                - paragraph [ref=e290]: Kombinasi unik espresso, susu creamy, dan aroma nutty dari black sesame (wijen hitam).
+              - generic [ref=e291]: Rp 35.000
+            - generic [ref=e292]:
+              - generic [ref=e293]:
+                - heading "Gui Hua Latte" [level=4] [ref=e295]
+                - paragraph [ref=e296]: Perpaduan espresso dengan aroma floral khas osmanthus, memberikan pengalaman minum kopi yang berkelas.
+              - generic [ref=e297]: Rp 35.000
+            - generic [ref=e298]:
+              - generic [ref=e299]:
+                - heading "Manuka Coffee" [level=4] [ref=e301]
+                - paragraph [ref=e302]: Kombinasi aromatik kopi dengan madu Manuka yang kaya manfaat.
+              - generic [ref=e303]: Rp 35.000
+            - generic [ref=e304]:
+              - generic [ref=e305]:
+                - heading "Espresso Tonic" [level=4] [ref=e307]
+                - paragraph [ref=e308]: Rasa espresso yang bold dipadu dengan air tonik yang segar.
+              - generic [ref=e309]: Rp 30.000
+            - generic [ref=e310]:
+              - generic [ref=e311]:
+                - heading "Amber Bloom" [level=4] [ref=e313]
+                - paragraph [ref=e314]: Perpaduan teh hangat dan sensasi segar — harmoni antara floral tea dan espresso yang ringan.
+                - generic [ref=e315]:
+                  - generic [ref=e316]: "Notes:"
+                  - generic [ref=e317]: Floral
+                  - generic [ref=e318]: Citrus
+                  - generic [ref=e319]: Fresh
+              - generic [ref=e320]: Rp 38.000
+        - generic [ref=e321]:
+          - generic [ref=e322]:
+            - img [ref=e324]
+            - generic [ref=e326]:
+              - heading "Bru Bites" [level=3] [ref=e327]
+              - paragraph [ref=e328]: Pendamping kopi sempurna — dibuat fresh setiap hari dengan bahan pilihan, layaknya café di Paris.
+          - generic [ref=e330]:
+            - generic [ref=e331]:
+              - heading "Strawberry Cheese Cream Madeleine" [level=4] [ref=e333]
+              - paragraph [ref=e334]: Madeleine artisanal dengan lapisan strawberry, keju krim yang lembut, dan tekstur ringan yang meleleh di mulut.
+              - generic [ref=e335]:
+                - generic [ref=e336]: "Notes:"
+                - generic [ref=e337]: Sweet
+                - generic [ref=e338]: Creamy
+                - generic [ref=e339]: Tangy
+            - generic [ref=e340]: Rp 25.000
+    - generic [ref=e341]:
+      - generic [ref=e342]:
+        - generic [ref=e343]: Kata Mereka
+        - heading "Bru Lab dalam Hati Mereka" [level=2] [ref=e344]
+      - generic [ref=e346]:
+        - generic [ref=e347]:
+          - img [ref=e348]
+          - generic "5 stars" [ref=e351]:
+            - img [ref=e352]
+            - img [ref=e354]
+            - img [ref=e356]
+            - img [ref=e358]
+            - img [ref=e360]
+          - paragraph [ref=e362]: “Suasana ternyaman untuk WFC!”
+          - paragraph [ref=e363]: — Andini R.
+        - generic [ref=e364]:
+          - img [ref=e365]
+          - generic "5 stars" [ref=e368]:
+            - img [ref=e369]
+            - img [ref=e371]
+            - img [ref=e373]
+            - img [ref=e375]
+            - img [ref=e377]
+          - paragraph [ref=e379]: “Rasa kopinya bener-bener complex dan presisi.”
+          - paragraph [ref=e380]: — Rizky M.
+        - generic [ref=e381]:
+          - img [ref=e382]
+          - generic "5 stars" [ref=e385]:
+            - img [ref=e386]
+            - img [ref=e388]
+            - img [ref=e390]
+            - img [ref=e392]
+            - img [ref=e394]
+          - paragraph [ref=e396]: “Madeleine-nya juara.”
+          - paragraph [ref=e397]: — Sinta P.
+        - generic [ref=e398]:
+          - img [ref=e399]
+          - generic "5 stars" [ref=e402]:
+            - img [ref=e403]
+            - img [ref=e405]
+            - img [ref=e407]
+            - img [ref=e409]
+            - img [ref=e411]
+          - paragraph [ref=e413]: “Magic Coffee jadi ritual pagi saya.”
+          - paragraph [ref=e414]: — Fahmi L.
+        - generic [ref=e415]:
+          - img [ref=e416]
+          - generic "5 stars" [ref=e419]:
+            - img [ref=e420]
+            - img [ref=e422]
+            - img [ref=e424]
+            - img [ref=e426]
+            - img [ref=e428]
+          - paragraph [ref=e430]: “Single origin-nya bikin saya jatuh cinta sama kopi lagi.”
+          - paragraph [ref=e431]: — Dewi K.
+        - generic [ref=e432]:
+          - img [ref=e433]
+          - generic "5 stars" [ref=e436]:
+            - img [ref=e437]
+            - img [ref=e439]
+            - img [ref=e441]
+            - img [ref=e443]
+            - img [ref=e445]
+          - paragraph [ref=e447]: “Ambiance-nya cozy banget, gak mau pulang.”
+          - paragraph [ref=e448]: — Hendra S.
+        - generic [ref=e449]:
+          - img [ref=e450]
+          - generic "5 stars" [ref=e453]:
+            - img [ref=e454]
+            - img [ref=e456]
+            - img [ref=e458]
+            - img [ref=e460]
+            - img [ref=e462]
+          - paragraph [ref=e464]: “Suasana ternyaman untuk WFC!”
+          - paragraph [ref=e465]: — Andini R.
+        - generic [ref=e466]:
+          - img [ref=e467]
+          - generic "5 stars" [ref=e470]:
+            - img [ref=e471]
+            - img [ref=e473]
+            - img [ref=e475]
+            - img [ref=e477]
+            - img [ref=e479]
+          - paragraph [ref=e481]: “Rasa kopinya bener-bener complex dan presisi.”
+          - paragraph [ref=e482]: — Rizky M.
+        - generic [ref=e483]:
+          - img [ref=e484]
+          - generic "5 stars" [ref=e487]:
+            - img [ref=e488]
+            - img [ref=e490]
+            - img [ref=e492]
+            - img [ref=e494]
+            - img [ref=e496]
+          - paragraph [ref=e498]: “Madeleine-nya juara.”
+          - paragraph [ref=e499]: — Sinta P.
+        - generic [ref=e500]:
+          - img [ref=e501]
+          - generic "5 stars" [ref=e504]:
+            - img [ref=e505]
+            - img [ref=e507]
+            - img [ref=e509]
+            - img [ref=e511]
+            - img [ref=e513]
+          - paragraph [ref=e515]: “Magic Coffee jadi ritual pagi saya.”
+          - paragraph [ref=e516]: — Fahmi L.
+        - generic [ref=e517]:
+          - img [ref=e518]
+          - generic "5 stars" [ref=e521]:
+            - img [ref=e522]
+            - img [ref=e524]
+            - img [ref=e526]
+            - img [ref=e528]
+            - img [ref=e530]
+          - paragraph [ref=e532]: “Single origin-nya bikin saya jatuh cinta sama kopi lagi.”
+          - paragraph [ref=e533]: — Dewi K.
+        - generic [ref=e534]:
+          - img [ref=e535]
+          - generic "5 stars" [ref=e538]:
+            - img [ref=e539]
+            - img [ref=e541]
+            - img [ref=e543]
+            - img [ref=e545]
+            - img [ref=e547]
+          - paragraph [ref=e549]: “Ambiance-nya cozy banget, gak mau pulang.”
+          - paragraph [ref=e550]: — Hendra S.
+      - generic [ref=e552]:
+        - generic [ref=e553]:
+          - img [ref=e554]
+          - generic "5 stars" [ref=e557]:
+            - img [ref=e558]
+            - img [ref=e560]
+            - img [ref=e562]
+            - img [ref=e564]
+            - img [ref=e566]
+          - paragraph [ref=e568]: “Ambiance-nya cozy banget, gak mau pulang.”
+          - paragraph [ref=e569]: — Hendra S.
+        - generic [ref=e570]:
+          - img [ref=e571]
+          - generic "5 stars" [ref=e574]:
+            - img [ref=e575]
+            - img [ref=e577]
+            - img [ref=e579]
+            - img [ref=e581]
+            - img [ref=e583]
+          - paragraph [ref=e585]: “Single origin-nya bikin saya jatuh cinta sama kopi lagi.”
+          - paragraph [ref=e586]: — Dewi K.
+        - generic [ref=e587]:
+          - img [ref=e588]
+          - generic "5 stars" [ref=e591]:
+            - img [ref=e592]
+            - img [ref=e594]
+            - img [ref=e596]
+            - img [ref=e598]
+            - img [ref=e600]
+          - paragraph [ref=e602]: “Magic Coffee jadi ritual pagi saya.”
+          - paragraph [ref=e603]: — Fahmi L.
+        - generic [ref=e604]:
+          - img [ref=e605]
+          - generic "5 stars" [ref=e608]:
+            - img [ref=e609]
+            - img [ref=e611]
+            - img [ref=e613]
+            - img [ref=e615]
+            - img [ref=e617]
+          - paragraph [ref=e619]: “Madeleine-nya juara.”
+          - paragraph [ref=e620]: — Sinta P.
+        - generic [ref=e621]:
+          - img [ref=e622]
+          - generic "5 stars" [ref=e625]:
+            - img [ref=e626]
+            - img [ref=e628]
+            - img [ref=e630]
+            - img [ref=e632]
+            - img [ref=e634]
+          - paragraph [ref=e636]: “Rasa kopinya bener-bener complex dan presisi.”
+          - paragraph [ref=e637]: — Rizky M.
+        - generic [ref=e638]:
+          - img [ref=e639]
+          - generic "5 stars" [ref=e642]:
+            - img [ref=e643]
+            - img [ref=e645]
+            - img [ref=e647]
+            - img [ref=e649]
+            - img [ref=e651]
+          - paragraph [ref=e653]: “Suasana ternyaman untuk WFC!”
+          - paragraph [ref=e654]: — Andini R.
+        - generic [ref=e655]:
+          - img [ref=e656]
+          - generic "5 stars" [ref=e659]:
+            - img [ref=e660]
+            - img [ref=e662]
+            - img [ref=e664]
+            - img [ref=e666]
+            - img [ref=e668]
+          - paragraph [ref=e670]: “Ambiance-nya cozy banget, gak mau pulang.”
+          - paragraph [ref=e671]: — Hendra S.
+        - generic [ref=e672]:
+          - img [ref=e673]
+          - generic "5 stars" [ref=e676]:
+            - img [ref=e677]
+            - img [ref=e679]
+            - img [ref=e681]
+            - img [ref=e683]
+            - img [ref=e685]
+          - paragraph [ref=e687]: “Single origin-nya bikin saya jatuh cinta sama kopi lagi.”
+          - paragraph [ref=e688]: — Dewi K.
+        - generic [ref=e689]:
+          - img [ref=e690]
+          - generic "5 stars" [ref=e693]:
+            - img [ref=e694]
+            - img [ref=e696]
+            - img [ref=e698]
+            - img [ref=e700]
+            - img [ref=e702]
+          - paragraph [ref=e704]: “Magic Coffee jadi ritual pagi saya.”
+          - paragraph [ref=e705]: — Fahmi L.
+        - generic [ref=e706]:
+          - img [ref=e707]
+          - generic "5 stars" [ref=e710]:
+            - img [ref=e711]
+            - img [ref=e713]
+            - img [ref=e715]
+            - img [ref=e717]
+            - img [ref=e719]
+          - paragraph [ref=e721]: “Madeleine-nya juara.”
+          - paragraph [ref=e722]: — Sinta P.
+        - generic [ref=e723]:
+          - img [ref=e724]
+          - generic "5 stars" [ref=e727]:
+            - img [ref=e728]
+            - img [ref=e730]
+            - img [ref=e732]
+            - img [ref=e734]
+            - img [ref=e736]
+          - paragraph [ref=e738]: “Rasa kopinya bener-bener complex dan presisi.”
+          - paragraph [ref=e739]: — Rizky M.
+        - generic [ref=e740]:
+          - img [ref=e741]
+          - generic "5 stars" [ref=e744]:
+            - img [ref=e745]
+            - img [ref=e747]
+            - img [ref=e749]
+            - img [ref=e751]
+            - img [ref=e753]
+          - paragraph [ref=e755]: “Suasana ternyaman untuk WFC!”
+          - paragraph [ref=e756]: — Andini R.
+      - generic [ref=e757]:
+        - paragraph [ref=e759]: Suasana yang membuat Anda ingin kembali lagi.
+        - generic [ref=e760]:
+          - img "Bru Lab café interior — warm and cozy" [ref=e762] [cursor=pointer]
+          - img "Premium coffee beans" [ref=e765] [cursor=pointer]
+          - img "Artisan pour-over coffee" [ref=e768] [cursor=pointer]
+          - img "Latte art by Bru Lab barista" [ref=e771] [cursor=pointer]
+          - img "Specialty coffee served at Bru Lab" [ref=e774] [cursor=pointer]
+          - img "Artisanal madeleine pastry" [ref=e777] [cursor=pointer]
+        - generic [ref=e779]:
+          - paragraph [ref=e780]: Ikuti perjalanan rasa kami —
+          - generic [ref=e781]:
+            - link "Follow Instagram @brulab.co" [ref=e782] [cursor=pointer]:
+              - /url: https://www.instagram.com/brulab.co?igsh=MXN2d2g0ZjU5dGF0MA==
+              - img [ref=e783]
+              - text: "@brulab.co"
+            - link "Follow TikTok @brulab.co" [ref=e785] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@brulab.co?_t=ZS-8uAh9Wlupx2&_r=1
+              - img [ref=e786]
+              - text: TikTok
+  - contentinfo [ref=e788]:
+    - img [ref=e790]
+    - generic [ref=e792]:
+      - generic [ref=e793]:
+        - generic [ref=e794]:
+          - generic [ref=e795]:
+            - img [ref=e797]
+            - generic [ref=e799]: Bru Lab
+          - paragraph [ref=e800]: Sentuhan Presisi, Sensasi Kopi Sejati. Specialty coffee artisan dengan kehangatan yang tak tertandingi.
+          - generic [ref=e801]:
+            - link "Instagram Bru Lab" [ref=e802] [cursor=pointer]:
+              - /url: https://www.instagram.com/brulab.co?igsh=MXN2d2g0ZjU5dGF0MA==
+              - img [ref=e803]
+            - link "TikTok Bru Lab" [ref=e805] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@brulab.co?_t=ZS-8uAh9Wlupx2&_r=1
+              - img [ref=e806]
+        - generic [ref=e808]:
+          - heading "Navigasi" [level=3] [ref=e809]
+          - list [ref=e810]:
+            - listitem [ref=e811]:
+              - link "Menu Kami" [ref=e812] [cursor=pointer]:
+                - /url: "#full-menu"
+            - listitem [ref=e813]:
+              - link "Tentang Kami" [ref=e814] [cursor=pointer]:
+                - /url: "#about"
+            - listitem [ref=e815]:
+              - link "Review" [ref=e816] [cursor=pointer]:
+                - /url: "#reviews"
+        - generic [ref=e817]:
+          - heading "Pesan Online" [level=3] [ref=e818]
+          - generic [ref=e819]:
+            - link "Grab" [ref=e820] [cursor=pointer]:
+              - /url: https://r.grab.com/g/6-20250223_183215_6AC4B52D188A43EE8D9283EA5417E5EC_MEXMPS-6-C64YHE4FCX2DTA
+              - img [ref=e821]
+              - generic [ref=e824]: Grab
+              - img [ref=e825]
+            - link "GoFood" [ref=e829] [cursor=pointer]:
+              - /url: https://gofood.link/a/NNXGtg7
+              - img [ref=e830]
+              - generic [ref=e834]: GoFood
+              - img [ref=e835]
+        - generic [ref=e839]:
+          - heading "Temukan Kami" [level=3] [ref=e840]
+          - link "Buka lokasi di Google Maps" [ref=e842] [cursor=pointer]:
+            - /url: https://www.google.com/maps?cid=15623120091397780815&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ
+            - img [ref=e843]
+            - generic [ref=e846]:
+              - text: Lihat di Google Maps
+              - img [ref=e847]
+      - generic:
+        - paragraph: © 2026Bru Lab. Crafted with precision & warmth.
+        - generic:
+          - link "@brulab.co":
+            - /url: https://www.instagram.com/brulab.co?igsh=MXN2d2g0ZjU5dGF0MA==
+          - generic: ·
+          - link "@brulab.co":
+            - /url: https://www.tiktok.com/@brulab.co?_t=ZS-8uAh9Wlupx2&_r=1
+  - button "Open Next.js Dev Tools" [ref=e856] [cursor=pointer]:
+    - img [ref=e857]

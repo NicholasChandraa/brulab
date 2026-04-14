@@ -1,26 +1,89 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-sand: #E6D5C3;
+  --color-sand-dark: #D4BFA8;
+  --color-mocha: #4A3728;
+  --color-espresso: #1A110D;
+  --color-caramel: #D97706;
+  --color-caramel-light: #F59E0B;
+  --color-caramel-dark: #92400E;
+  --color-cream: #FFF8F0;
+
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+*, *::before, *::after {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #E6D5C3;
+  color: #4A3728;
+  font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #E6D5C3; }
+::-webkit-scrollbar-thumb { background: #D97706; border-radius: 3px; }
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid #D97706;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Marquee */
+@keyframes marquee-left {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+@keyframes marquee-right {
+  from { transform: translateX(-50%); }
+  to   { transform: translateX(0); }
+}
+.animate-marquee         { animation: marquee-left  35s linear infinite; will-change: transform; }
+.animate-marquee-reverse { animation: marquee-right 35s linear infinite; will-change: transform; }
+
+/* Utilities */
+.text-gradient-caramel {
+  background: linear-gradient(135deg, #D97706 0%, #F59E0B 50%, #92400E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass-warm {
+  background: rgba(250, 240, 230, 0.68);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid rgba(74, 55, 40, 0.1);
+}
+
+.shadow-neumorphic {
+  box-shadow:
+    6px 6px 14px rgba(74, 55, 40, 0.18),
+    -4px -4px 10px rgba(255, 248, 240, 0.75);
+}
+.shadow-neumorphic-sm {
+  box-shadow:
+    3px 3px 8px rgba(74, 55, 40, 0.13),
+    -2px -2px 6px rgba(255, 248, 240, 0.65);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-marquee-reverse { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+  html { scroll-behavior: auto; }
 }

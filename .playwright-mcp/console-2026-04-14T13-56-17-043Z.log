@@ -1,0 +1,1624 @@
+[     238ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[     266ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  254191ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  254306ms] [LOG] [Fast Refresh] done in 60ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  265191ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  265288ms] [LOG] [Fast Refresh] done in 41ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  276283ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  276381ms] [LOG] [Fast Refresh] done in 135ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  297509ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  297579ms] [LOG] [Fast Refresh] done in 63ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  315866ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  315966ms] [LOG] [Fast Refresh] done in 149ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  322435ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  322503ms] [LOG] [Fast Refresh] done in 51ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  355258ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  355379ms] [LOG] [Fast Refresh] done in 166ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  372027ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  372082ms] [LOG] [Fast Refresh] done in 46ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  395271ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  395341ms] [LOG] [Fast Refresh] done in 65ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  409255ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  409324ms] [LOG] [Fast Refresh] done in 37ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  421739ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  421810ms] [LOG] [Fast Refresh] done in 52ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  421930ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  422028ms] [LOG] [Fast Refresh] done in 73ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  430960ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  431023ms] [LOG] [Fast Refresh] done in 114ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  432126ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  432192ms] [LOG] [Fast Refresh] done in 42ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  433138ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  433210ms] [LOG] [Fast Refresh] done in 35ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  443636ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  443671ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=wnywt#full-menu:0
+[  443729ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  443730ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  443789ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  443790ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  443853ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  443853ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  443915ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  443915ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  443977ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  443977ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444041ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444041ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444103ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444104ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444166ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444167ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444229ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444229ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444323ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444323ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444386ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444386ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444448ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444448ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444514ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444514ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444573ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444573ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444635ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444636ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444683ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444683ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444746ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444747ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444809ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444809ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444871ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444871ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444933ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444934ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444996ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  444996ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445058ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445058ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445120ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445121ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445183ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445183ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445246ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445246ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445307ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445307ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445369ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445370ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445432ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445432ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445495ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445495ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445559ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445559ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445620ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445620ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445682ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445682ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445744ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445744ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445806ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445806ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445868ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445869ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445932ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445932ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445980ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  445981ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446043ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446043ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446106ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446107ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446168ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446168ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446231ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446231ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446279ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446279ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446342ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446343ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446391ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-client] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446391ms] [ERROR] ./app/components/MobileFooter.tsx:6:1
+Export WhatsAppIcon doesn't exist in target module
+  4 | import { motion, AnimatePresence } from "framer-motion";
+  5 | import { MessageCircle } from "lucide-react";
+> 6 | import { GrabIcon, GoFoodIcon, WhatsAppIcon } from "./BrandIcons";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const EASE = [0.23, 1, 0.32, 1] as const;
+  9 |
+
+The export WhatsAppIcon was not found in module [project]/app/components/BrandIcons.tsx [app-ssr] (ecmascript).
+Did you mean to import GrabIcon?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/MobileFooter.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  446426ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  446519ms] [LOG] [Fast Refresh] done in 43ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  466263ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  466314ms] [LOG] [Fast Refresh] done in 55ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  483765ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[  483824ms] [LOG] [Fast Refresh] done in 31ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431

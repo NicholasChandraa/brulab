@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="32" fill="#D97706"/>
+
+  <!-- Coffee cup (lucide Coffee icon, centered & scaled) -->
+  <!-- Cup body -->
+  <path d="M18 26 L20 46 Q20 48 22 48 L38 48 Q40 48 40 46 L42 26 Z" stroke="white" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
+  <!-- Handle -->
+  <path d="M42 32 Q50 32 50 38 Q50 44 42 44" stroke="white" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- Steam left -->
+  <path d="M25 21 Q23 17 25 13" stroke="white" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- Steam middle -->
+  <path d="M30 20 Q28 16 30 12" stroke="white" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- Steam right -->
+  <path d="M35 21 Q33 17 35 13" stroke="white" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+</svg>
